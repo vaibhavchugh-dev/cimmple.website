@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFile,access} from 'node:fs/promises';
 import {pages} from '../src/content.js';
+import {leaders} from '../src/leaders.js';
+// Leadership bios describe past experience of individuals; the Hospitality exclusion applies to the company's offerings only.
+const withoutLeaderBios=html=>leaders.flatMap(l=>l.bio).reduce((h,b)=>h.replaceAll(b,''),html);
 const {basePath,origin,indexable}=JSON.parse(await readFile('dist/deployment.json','utf8'));
 const publicPath=p=>basePath.slice(0,-1)+p;
 const diskPath=p=>'dist/'+p.slice(basePath.length);
@@ -21,7 +24,7 @@ for(const p of pages){
   if(/\.[a-z0-9]+$/i.test(url)){await access(diskPath(url));continue}
   const route='/'+url.slice(basePath.length);assert(pages.some(p=>p.path===route),'Broken link '+url+' on '+p.path);
  }
- assert(!/hospitality/i.test(html));
+ assert(!/hospitality/i.test(withoutLeaderBios(html)),'Hospitality must not appear outside leadership bios: '+p.path);
  assert(!/<iframe[^>]+src="[^"]*google\./i.test(html),'Third-party map must load only after the visitor chooses to show it: '+p.path);
  if(p.kind==='article'){assert(/"datePublished":"\d{4}-\d{2}-\d{2}"/.test(html),'Article needs datePublished: '+p.path);assert(html.includes('class="byline"'),'Article needs a byline: '+p.path)}
  if(p.path==='/')assert(html.includes('"Identification Number"')&&html.includes('ACO-4148')&&html.includes('"sameAs":["https://www.linkedin.com/company/cimmplex-innovations-llp/"]'),'Organization schema needs the identification number and LinkedIn sameAs');

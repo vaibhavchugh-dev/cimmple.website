@@ -18,6 +18,7 @@ export const pages = [
 {path:'/products/',name:'Products',description:'Explore Cimmple software products: CimmpleFlow machine shop ERP and CimmplePay payroll and HR software.'},
 {path:'/products/cimmpleflow/',name:'CimmpleFlow',description:'CimmpleFlow is machine shop ERP and cloud manufacturing software for CNC job shops: quoting, production tracking, quality traceability, inventory, shop accounting, and AI invoice extraction.',kind:'product'},
 {path:'/products/cimmplepay/',name:'CimmplePay',description:'CimmplePay is payroll and HR software for growing businesses: payroll calculations, payroll taxes, pay stubs, employee self-service, time, leave, and HR workflows.',kind:'product'},
+{path:'/work/',name:'Work',description:'Client websites, e-commerce platforms, and ERP deployments built and supported by Cimmplex Innovations LLP.'},
 {path:'/dedicated-teams/',name:'Dedicated Teams',description:'Explore focused software delivery teams for MVPs, AI, data, cloud, ERP, automation, and integrations.'},
 {path:'/alliances/',name:'Technology Ecosystem',description:'Explore technologies that can support Cimmple software development and integration projects.'},
 {path:'/insights/',name:'Insights',noindex:true,description:'Practical articles on software modernization, data quality, and business automation.'},
