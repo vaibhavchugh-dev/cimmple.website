@@ -43,6 +43,35 @@ h1,h2,h3,h4,.brand{font-family:Manrope,Arial,sans-serif}
 @media(max-width:900px){.company-bento{grid-template-columns:minmax(0,1fr)}.bento-tile.bento-map{grid-row:auto}.bento-map-frame{flex:none;min-height:0;height:260px}}
 @media(max-width:640px){.bento-steps ol{grid-template-columns:minmax(0,1fr)}.bento-tile{padding:22px}.bento-map-copy{padding:20px 22px}}
 .map-consent{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;background:#eef1f8}.map-consent p{margin:0;max-width:34ch;font-size:14px;line-height:1.5;color:#4d5160}
+.testimonial-card{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 18px 50px rgba(20,21,29,.06)}
+.testimonial-org{padding:36px;background-color:var(--navy);background-image:radial-gradient(120% 90% at 0% 0%,rgba(0,184,199,.28),transparent 60%),radial-gradient(100% 80% at 100% 100%,rgba(129,72,237,.32),transparent 60%);display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.testimonial-org .eyebrow{margin:0;color:#7fe3ec}
+.testimonial-logo-tile{background:#fff;border-radius:14px;padding:20px 26px;display:flex;align-items:center;justify-content:center;margin:6px 0 10px}
+.testimonial-logo-tile img{display:block;width:120px;height:auto}
+.testimonial-org .testimonial-company{font-size:26px;margin:0;color:#fff}
+.testimonial-org p{margin:0;color:#c9cadb;font-size:15px;line-height:1.55}
+.testimonial-org .eyebrow{color:#7fe3ec}
+.testimonial-location{font-size:13px;letter-spacing:.04em;color:#9fa1b8}
+.testimonial-main{padding:44px 48px;display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.testimonial-mark{display:block;font-family:Georgia,serif;font-size:110px;line-height:.7;height:52px;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.testimonial-main blockquote{margin:0}
+.testimonial-main blockquote p{margin:0;font-size:clamp(1.35rem,2.2vw,1.85rem);line-height:1.4;letter-spacing:-.02em;color:var(--ink);font-weight:500}
+.testimonial-main blockquote strong{font-weight:700;text-decoration-line:underline;text-decoration-color:#00b8c7;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-skip-ink:auto}
+.testimonial-person{display:flex;align-items:center;gap:14px}
+.testimonial-avatar{width:48px;height:48px;border-radius:50%;background:var(--gradient);color:#fff;display:grid;place-items:center;font-weight:700;font-size:16px;flex:none}
+.testimonial-person div{display:flex;flex-direction:column}
+.testimonial-person strong{font-size:17px;color:var(--ink)}
+.testimonial-person div span{font-size:14px;color:var(--muted)}
+.testimonial-values{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.testimonial-values li{padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:#4a4e5c;background:#f8f9fc}
+.testimonial-values li:before{content:'\2713';margin-right:8px;color:#15a4b5}
+.testimonial-toggle{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border:1px solid var(--ink);border-radius:999px;background:transparent;color:var(--ink);font-weight:600;font-size:15px}
+.testimonial-toggle:hover{background:var(--ink);color:#fff}
+.testimonial-full{max-width:760px;margin:40px auto 0;padding-top:32px;border-top:1px solid var(--line)}
+.testimonial-full h3{font-size:24px}
+.testimonial-full p{font-size:17px;line-height:1.75}
+.testimonial-full .testimonial-sign{font-weight:600;color:var(--ink)}
+@media(max-width:900px){.testimonial-card{grid-template-columns:minmax(0,1fr)}.testimonial-main{padding:32px 26px}.testimonial-org{padding:28px 26px}}
 .reading .byline{margin:0 0 2.2rem;font-size:15px;line-height:1.5;color:var(--muted)}.article-card .article-meta{margin:0 0 14px;font-size:13px;color:var(--muted)}
 .reading ul{margin:0 0 1.4em;padding-left:1.3em}.reading li{font-size:18px;line-height:1.75;margin-bottom:.55em}@media(max-width:640px){.reading li{font-size:16px}}
 .team-jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}.team-jump a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14px;color:var(--ink)}.team-jump a:hover{border-color:#9271d3;color:var(--purple)}

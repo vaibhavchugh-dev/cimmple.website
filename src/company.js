@@ -3,6 +3,7 @@ export const company = {
   legalName: 'Cimmplex Innovations LLP',
   identificationNumber: 'ACO-4148',
   email: 'contact@cimmple.com',
+  linkedin: 'https://www.linkedin.com/company/cimmplex-innovations-llp/',
   addressLines: [
     '208 Trump Tower, Omaxe New Heights',
     'Sector 78, Faridabad, Haryana 121010',
